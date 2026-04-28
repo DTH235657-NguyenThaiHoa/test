@@ -1,0 +1,401 @@
+﻿namespace Vintage
+{
+    partial class frmPhieuNhap_XacNhan
+    {
+        /// <summary>
+        /// Required designer variable.
+        /// </summary>
+        private System.ComponentModel.IContainer components = null;
+
+        /// <summary>
+        /// Clean up any resources being used.
+        /// </summary>
+        /// <param name="disposing">true if managed resources should be disposed; otherwise, false.</param>
+        protected override void Dispose(bool disposing)
+        {
+            if (disposing && (components != null))
+            {
+                components.Dispose();
+            }
+            base.Dispose(disposing);
+        }
+
+        #region Windows Form Designer generated code
+
+        /// <summary>
+        /// Required method for Designer support - do not modify
+        /// the contents of this method with the code editor.
+        /// </summary>
+        private void InitializeComponent()
+        {
+            dataGridView = new DataGridView();
+            ID = new DataGridViewTextBoxColumn();
+            TenSanPham = new DataGridViewTextBoxColumn();
+            SoLuong = new DataGridViewTextBoxColumn();
+            labelTenNhanVien = new Label();
+            label19 = new Label();
+            label17 = new Label();
+            label15 = new Label();
+            label12 = new Label();
+            labelTenHangSanXuat = new Label();
+            label11 = new Label();
+            label8 = new Label();
+            label9 = new Label();
+            label7 = new Label();
+            label6 = new Label();
+            label5 = new Label();
+            label4 = new Label();
+            label3 = new Label();
+            label2 = new Label();
+            label1 = new Label();
+            VINTAGE = new Label();
+            labelEmail = new Label();
+            labelMaPN = new Label();
+            labelNgayNhap = new Label();
+            btnXacNhan = new Button();
+            ((System.ComponentModel.ISupportInitialize)dataGridView).BeginInit();
+            SuspendLayout();
+            // 
+            // dataGridView
+            // 
+            dataGridView.AllowUserToAddRows = false;
+            dataGridView.AllowUserToDeleteRows = false;
+            dataGridView.AutoSizeColumnsMode = DataGridViewAutoSizeColumnsMode.Fill;
+            dataGridView.BackgroundColor = Color.White;
+            dataGridView.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.AutoSize;
+            dataGridView.Columns.AddRange(new DataGridViewColumn[] { ID, TenSanPham, SoLuong });
+            dataGridView.Location = new Point(83, 188);
+            dataGridView.MultiSelect = false;
+            dataGridView.Name = "dataGridView";
+            dataGridView.Size = new Size(470, 253);
+            dataGridView.TabIndex = 55;
+            // 
+            // ID
+            // 
+            ID.DataPropertyName = "ID";
+            ID.FillWeight = 30F;
+            ID.HeaderText = "ID";
+            ID.Name = "ID";
+            // 
+            // TenSanPham
+            // 
+            TenSanPham.DataPropertyName = "TenSanPham";
+            TenSanPham.FillWeight = 120F;
+            TenSanPham.HeaderText = "Sản phẩm";
+            TenSanPham.Name = "TenSanPham";
+            // 
+            // SoLuong
+            // 
+            SoLuong.DataPropertyName = "SoLuong";
+            SoLuong.FillWeight = 80F;
+            SoLuong.HeaderText = "Số lượng";
+            SoLuong.Name = "SoLuong";
+            // 
+            // labelTenNhanVien
+            // 
+            labelTenNhanVien.AutoSize = true;
+            labelTenNhanVien.Font = new Font("Segoe UI", 9F);
+            labelTenNhanVien.ForeColor = Color.FromArgb(128, 64, 0);
+            labelTenNhanVien.Location = new Point(154, 479);
+            labelTenNhanVien.Name = "labelTenNhanVien";
+            labelTenNhanVien.Size = new Size(16, 15);
+            labelTenNhanVien.TabIndex = 51;
+            labelTenNhanVien.Text = "...";
+            // 
+            // label19
+            // 
+            label19.AutoSize = true;
+            label19.Font = new Font("Segoe UI", 9F, FontStyle.Bold);
+            label19.ForeColor = Color.FromArgb(128, 64, 0);
+            label19.Location = new Point(83, 479);
+            label19.Name = "label19";
+            label19.Size = new Size(66, 15);
+            label19.TabIndex = 50;
+            label19.Text = "Nhân viên:";
+            // 
+            // label17
+            // 
+            label17.AutoSize = true;
+            label17.Font = new Font("Segoe UI", 9F, FontStyle.Bold);
+            label17.ForeColor = Color.FromArgb(128, 64, 0);
+            label17.Location = new Point(83, 459);
+            label17.Name = "label17";
+            label17.Size = new Size(38, 15);
+            label17.TabIndex = 48;
+            label17.Text = "Ngày:";
+            // 
+            // label15
+            // 
+            label15.AutoSize = true;
+            label15.Font = new Font("Segoe UI", 11F, FontStyle.Bold);
+            label15.ForeColor = Color.FromArgb(128, 64, 0);
+            label15.Location = new Point(482, 100);
+            label15.Name = "label15";
+            label15.Size = new Size(30, 20);
+            label15.TabIndex = 46;
+            label15.Text = "Số:";
+            // 
+            // label12
+            // 
+            label12.AutoSize = true;
+            label12.Font = new Font("Segoe UI", 9F, FontStyle.Bold);
+            label12.ForeColor = Color.FromArgb(128, 64, 0);
+            label12.Location = new Point(84, 155);
+            label12.Name = "label12";
+            label12.Size = new Size(39, 15);
+            label12.TabIndex = 44;
+            label12.Text = "Email:";
+            // 
+            // labelTenHangSanXuat
+            // 
+            labelTenHangSanXuat.AutoSize = true;
+            labelTenHangSanXuat.Font = new Font("Segoe UI", 9F);
+            labelTenHangSanXuat.ForeColor = Color.FromArgb(128, 64, 0);
+            labelTenHangSanXuat.Location = new Point(128, 137);
+            labelTenHangSanXuat.Name = "labelTenHangSanXuat";
+            labelTenHangSanXuat.Size = new Size(16, 15);
+            labelTenHangSanXuat.TabIndex = 43;
+            labelTenHangSanXuat.Text = "...";
+            // 
+            // label11
+            // 
+            label11.AutoSize = true;
+            label11.Font = new Font("Segoe UI", 9F, FontStyle.Bold);
+            label11.ForeColor = Color.FromArgb(128, 64, 0);
+            label11.Location = new Point(83, 137);
+            label11.Name = "label11";
+            label11.Size = new Size(39, 15);
+            label11.TabIndex = 42;
+            label11.Text = "Hãng:";
+            // 
+            // label8
+            // 
+            label8.AutoSize = true;
+            label8.Font = new Font("Segoe UI", 8.25F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            label8.ForeColor = Color.FromArgb(128, 64, 0);
+            label8.Location = new Point(275, 41);
+            label8.Name = "label8";
+            label8.Size = new Size(149, 13);
+            label8.TabIndex = 41;
+            label8.Text = "www.vintage-nowhere.com";
+            // 
+            // label9
+            // 
+            label9.AutoSize = true;
+            label9.Font = new Font("Segoe UI", 8.25F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            label9.ForeColor = Color.FromArgb(128, 64, 0);
+            label9.Location = new Point(226, 41);
+            label9.Name = "label9";
+            label9.Size = new Size(52, 13);
+            label9.TabIndex = 40;
+            label9.Text = "Website:";
+            // 
+            // label7
+            // 
+            label7.AutoSize = true;
+            label7.Font = new Font("Segoe UI", 8.25F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            label7.ForeColor = Color.FromArgb(128, 64, 0);
+            label7.Location = new Point(267, 25);
+            label7.Name = "label7";
+            label7.Size = new Size(73, 13);
+            label7.TabIndex = 39;
+            label7.Text = "0909 707 909";
+            // 
+            // label6
+            // 
+            label6.AutoSize = true;
+            label6.Font = new Font("Segoe UI", 8.25F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            label6.ForeColor = Color.FromArgb(128, 64, 0);
+            label6.Location = new Point(226, 25);
+            label6.Name = "label6";
+            label6.Size = new Size(30, 13);
+            label6.TabIndex = 38;
+            label6.Text = "SĐT:";
+            // 
+            // label5
+            // 
+            label5.AutoSize = true;
+            label5.Font = new Font("Segoe UI", 8.25F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            label5.ForeColor = Color.FromArgb(128, 64, 0);
+            label5.Location = new Point(438, 9);
+            label5.Name = "label5";
+            label5.Size = new Size(161, 13);
+            label5.TabIndex = 37;
+            label5.Text = "Quận 0, Thành phố Mưa Nhạt";
+            // 
+            // label4
+            // 
+            label4.AutoSize = true;
+            label4.Font = new Font("Segoe UI", 8.25F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            label4.ForeColor = Color.FromArgb(128, 64, 0);
+            label4.Location = new Point(225, 9);
+            label4.Name = "label4";
+            label4.Size = new Size(45, 13);
+            label4.TabIndex = 36;
+            label4.Text = "Địa chỉ:";
+            // 
+            // label3
+            // 
+            label3.AutoSize = true;
+            label3.Font = new Font("Segoe UI", 8.25F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            label3.ForeColor = Color.FromArgb(128, 64, 0);
+            label3.Location = new Point(265, 9);
+            label3.Name = "label3";
+            label3.Size = new Size(177, 13);
+            label3.TabIndex = 35;
+            label3.Text = "12/7 Hẻm Gió Cũ, Phường Lá Rơi,";
+            // 
+            // label2
+            // 
+            label2.AutoSize = true;
+            label2.Font = new Font("Segoe UI Semibold", 16F, FontStyle.Bold);
+            label2.ForeColor = Color.FromArgb(128, 64, 0);
+            label2.Location = new Point(214, 93);
+            label2.Name = "label2";
+            label2.Size = new Size(210, 30);
+            label2.TabIndex = 34;
+            label2.Text = "PHIẾU NHẬP HÀNG";
+            // 
+            // label1
+            // 
+            label1.AutoSize = true;
+            label1.Font = new Font("Segoe UI", 12F);
+            label1.ForeColor = Color.FromArgb(128, 64, 0);
+            label1.Location = new Point(70, 54);
+            label1.Name = "label1";
+            label1.Size = new Size(139, 21);
+            label1.TabIndex = 33;
+            label1.Text = "Thời trang Vintage";
+            // 
+            // VINTAGE
+            // 
+            VINTAGE.AutoSize = true;
+            VINTAGE.Font = new Font("Segoe UI Semibold", 36F, FontStyle.Bold);
+            VINTAGE.ForeColor = Color.FromArgb(128, 64, 0);
+            VINTAGE.Location = new Point(39, 0);
+            VINTAGE.Name = "VINTAGE";
+            VINTAGE.Size = new Size(149, 65);
+            VINTAGE.TabIndex = 32;
+            VINTAGE.Text = "1980s";
+            // 
+            // labelEmail
+            // 
+            labelEmail.AutoSize = true;
+            labelEmail.Font = new Font("Segoe UI", 9F);
+            labelEmail.ForeColor = Color.FromArgb(128, 64, 0);
+            labelEmail.Location = new Point(129, 155);
+            labelEmail.Name = "labelEmail";
+            labelEmail.Size = new Size(16, 15);
+            labelEmail.TabIndex = 56;
+            labelEmail.Text = "...";
+            // 
+            // labelMaPN
+            // 
+            labelMaPN.AutoSize = true;
+            labelMaPN.Font = new Font("Segoe UI", 9F);
+            labelMaPN.ForeColor = Color.FromArgb(128, 64, 0);
+            labelMaPN.Location = new Point(518, 104);
+            labelMaPN.Name = "labelMaPN";
+            labelMaPN.Size = new Size(16, 15);
+            labelMaPN.TabIndex = 57;
+            labelMaPN.Text = "...";
+            // 
+            // labelNgayNhap
+            // 
+            labelNgayNhap.AutoSize = true;
+            labelNgayNhap.Font = new Font("Segoe UI", 9F);
+            labelNgayNhap.ForeColor = Color.FromArgb(128, 64, 0);
+            labelNgayNhap.Location = new Point(128, 459);
+            labelNgayNhap.Name = "labelNgayNhap";
+            labelNgayNhap.Size = new Size(16, 15);
+            labelNgayNhap.TabIndex = 58;
+            labelNgayNhap.Text = "...";
+            // 
+            // btnXacNhan
+            // 
+            btnXacNhan.BackColor = Color.White;
+            btnXacNhan.FlatStyle = FlatStyle.Flat;
+            btnXacNhan.Font = new Font("Segoe UI", 9F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            btnXacNhan.ForeColor = Color.FromArgb(128, 64, 0);
+            btnXacNhan.Location = new Point(430, 512);
+            btnXacNhan.Name = "btnXacNhan";
+            btnXacNhan.Size = new Size(123, 28);
+            btnXacNhan.TabIndex = 59;
+            btnXacNhan.Text = "Xác nhận";
+            btnXacNhan.UseVisualStyleBackColor = false;
+            btnXacNhan.Click += btnXacNhan_Click;
+            // 
+            // frmPhieuNhap_XacNhan
+            // 
+            AutoScaleDimensions = new SizeF(7F, 15F);
+            AutoScaleMode = AutoScaleMode.Font;
+            BackColor = Color.White;
+            ClientSize = new Size(636, 564);
+            Controls.Add(btnXacNhan);
+            Controls.Add(labelNgayNhap);
+            Controls.Add(labelMaPN);
+            Controls.Add(labelEmail);
+            Controls.Add(dataGridView);
+            Controls.Add(labelTenNhanVien);
+            Controls.Add(label19);
+            Controls.Add(label17);
+            Controls.Add(label15);
+            Controls.Add(label12);
+            Controls.Add(labelTenHangSanXuat);
+            Controls.Add(label11);
+            Controls.Add(label8);
+            Controls.Add(label9);
+            Controls.Add(label7);
+            Controls.Add(label6);
+            Controls.Add(label5);
+            Controls.Add(label4);
+            Controls.Add(label3);
+            Controls.Add(label2);
+            Controls.Add(label1);
+            Controls.Add(VINTAGE);
+            Name = "frmPhieuNhap_XacNhan";
+            StartPosition = FormStartPosition.CenterScreen;
+            Text = "1980s - Xác nhận nhập hàng";
+            Load += frmPhieuNhap_XacNhan_Load;
+            ((System.ComponentModel.ISupportInitialize)dataGridView).EndInit();
+            ResumeLayout(false);
+            PerformLayout();
+        }
+
+        #endregion
+
+        private DataGridViewTextBoxColumn ThanhTien;
+        private DataGridViewTextBoxColumn DonGiaBan;
+        private DataGridView dataGridView;
+        private DataGridViewTextBoxColumn SoLuongBan;
+        private Label labelTongTien;
+        private Label label21;
+        private Label labelTenNhanVien;
+        private Label label19;
+        private Label labelNgayLap;
+        private Label label17;
+        private Label labelMaHD;
+        private Label label15;
+        private Label labelSDTKH;
+        private Label label12;
+        private Label labelTenHangSanXuat;
+        private Label label11;
+        private Label label8;
+        private Label label9;
+        private Label label7;
+        private Label label6;
+        private Label label5;
+        private Label label4;
+        private Label label3;
+        private Label label2;
+        private Label label1;
+        private Label VINTAGE;
+        private DataGridViewTextBoxColumn ID;
+        private DataGridViewTextBoxColumn TenSanPham;
+        private DataGridViewTextBoxColumn SoLuong;
+        private Label labelEmail;
+        private Label labelMaPN;
+        private Label labelNgayNhap;
+        private Button btnXacNhan;
+    }
+}
